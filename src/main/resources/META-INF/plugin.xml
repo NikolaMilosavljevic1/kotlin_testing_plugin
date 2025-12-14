@@ -1,0 +1,17 @@
+<idea-plugin>
+    <id>com.lowkey.sandboxplugin</id>
+    <name>Method Sandbox</name>
+    <vendor>Team Lowkey</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+    <actions>
+        <action
+                id="RunMethodSandbox"
+                class="com.codetester.plugin.actions.RunMethodSandboxAction"
+                text="Run Method Sandbox"
+                description="Run the selected Java method in a sandbox">
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
